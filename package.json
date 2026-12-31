@@ -1,1 +1,25 @@
-{"name":"sorokin-ymlfeed","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview --host 0.0.0.0","test":"node --test test/*.test.js"},"dependencies":{"@fontsource/manrope":"^5.2.8","exceljs":"^4.4.0","papaparse":"^5.5.3"},"devDependencies":{"vite":"^7.3.0"},"overrides":{"unzipper":"0.12.5","uuid":"11.1.1"}}
+{
+  "name": "sorokin-ymlfeed",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test test/*.test.js",
+    "prebuild": "node scripts/build-blog.mjs"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.2.8",
+    "exceljs": "^4.4.0",
+    "papaparse": "^5.5.3"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  },
+  "overrides": {
+    "unzipper": "0.12.5",
+    "uuid": "11.1.1"
+  }
+}
