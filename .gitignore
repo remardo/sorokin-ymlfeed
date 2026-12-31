@@ -8,3 +8,6 @@ design-*.png
 qa.cjs
 qa-export.yml
 
+
+!public/blog/
+!public/blog/**
